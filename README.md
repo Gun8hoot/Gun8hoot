@@ -1,7 +1,7 @@
 <div>
 	<a href="#">
 		<img rel="Profile widget" width=100% src="https://gun8hoot.me/api/v1/stats/profile?user=gun8hoot&background=transparent&description=42%20Le%20Havre%20student%20passionate%20about%20low-level%20development,%20reverse%20engineering%20and%20system%20administration">
-		<img rel="Title 'contribution city' widget" width=100% src="https://gun8hoot.me/api/v1/stats/title?text=contribution%20city&color=green&background=transparent">
+		<img rel="Title 'contributions city' widget" width=100% src="https://gun8hoot.me/api/v1/stats/title?text=contributions%20city&color=green&background=transparent">
 		<img rel="Contribution city widget" width=100% src="https://gun8hoot.me/api/v1/stats/city?user=gun8hoot&type=wireframe&background=transparent">
 		<img rel="Title 'projects' widget" width=100% src="https://gun8hoot.me/api/v1/stats/title?text=projects&color=green&background=transparent">
 	</a>
