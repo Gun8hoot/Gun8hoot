@@ -38,6 +38,9 @@
 		<a target="_blank" href="https://leetcode.com/u/gun8hoot/">
 			<img src="https://gun8hoot.me/api/v1/stats/badges?name=leetcode">
 		</a>
+		<a target="_blank" href="https://www.linkedin.com/in/clavel-nathan">
+			<img src="https://gun8hoot.me/api/v1/stats/badges?name=linkedin">
+		</a>
 		<a target="_blank" href="https://gun8hoot.me">
 			<img src="https://gun8hoot.me/api/v1/stats/badges?name=portfolio">
 		</a>
